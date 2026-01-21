@@ -20,7 +20,7 @@
         @media print {
             @page {
                 size: A4;
-                margin: 0;
+                margin: 10mm; /* Standard safe margin for printers */
             }
             body {
                 margin: 0;
@@ -32,10 +32,8 @@
                 display: none !important;
             }
             .print-area {
-                width: 210mm;
-                min-height: 297mm;
-                padding: 0;
-                margin: 0;
+                width: 190mm; /* A4 width 210mm minus 20mm margins */
+                margin: 0 auto;
                 background: white !important;
             }
         }
@@ -46,7 +44,8 @@
             background: white;
             box-shadow: 0 4px 12px rgba(0,0,0,0.08);
             margin: 20px auto;
-            padding: 5mm;
+            padding: 10mm; /* Visual margin on screen matches print safety */
+            box-sizing: border-box;
         }
     </style>
 <script type="importmap">

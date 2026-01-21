@@ -168,7 +168,7 @@ const App: React.FC = () => {
         {/* Content Area - Light Theme */}
         <main className="flex-grow p-8 flex flex-col items-center overflow-auto no-print bg-[#f0f2f5]">
           <div className="mb-4 text-[14px] text-gray-400 font-medium">
-            A4 Document Preview • {formData.columns} Columns Grid
+            A4 Document Preview • Standard 10mm Print Margins Applied
           </div>
           <div className="a4-preview shadow-lg">
             <div className={`grid ${gridColsClass}`} style={gridStyle}>
